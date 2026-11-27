@@ -1,44 +1,38 @@
-# Hi, I'm Yomna Mohamed 👋
+<h1 align="center">Hi, I'm Yomna Mohamed 👋</h1>
 
-### Software Engineer | Flutter Developer
+<h3 align="center">
+  Software Engineer | Computer Science Graduate
+</h3>
 
-I'm a Computer Science graduate with hands-on experience in software development, particularly building cross-platform applications using Flutter and Dart.
-
-I enjoy solving problems, understanding technical requirements, and turning ideas into practical software solutions.
+<p align="center">
+  Building practical applications and turning ideas into software solutions.
+</p>
 
 ---
 
 ## 👩‍💻 About Me
 
 - 🎓 Computer Science graduate from Assiut University.
-- 📱 Experienced in developing cross-platform mobile applications using Flutter and Dart.
-- 🔥 Worked with Firebase and REST APIs to build application features.
+- 📱 Hands-on experience in cross-platform mobile development using Flutter and Dart.
+- 🔥 Worked with Firebase and REST APIs to implement application features.
 - 🧩 Interested in problem-solving, software design, and understanding business logic.
-- 🤝 Enjoy collaborating with teams and learning new technologies.
+- 🤝 Enjoy collaborating with teams and continuously learning new technologies.
 
 ---
 
-## 🛠️ Technical Skills
+## 🛠️ Technologies & Tools
 
-**Programming Languages**
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=dart,flutter,firebase,python,c,cpp,cs,git,github,vscode,figma&perline=6" alt="Technical Skills"/>
+  </a>
+</p>
 
-Dart · Python · C · C++ · C#
+### Other Technical Skills
 
-**Mobile Development**
-
-Flutter · Cross-Platform Development
-
-**Backend & Database**
-
-Firebase · Cloud Firestore · Firebase Realtime Database · SQLite · Hive · REST APIs
-
-**Tools & Technologies**
-
-Git · GitHub · VS Code · android studio · Figma
-
-**Core Skills**
-
-Problem Solving · Requirements Analysis · Workflow Design · Database Fundamentals · Business Logic Understanding
+- **Backend & Database:** REST APIs, Cloud Firestore, Firebase Realtime Database, SQLite, Hive.
+- **Development:** Cross-Platform Development, State Management (GetX, Provider, Bloc).
+- **Core Skills:** Problem Solving, Requirements Analysis, Workflow Design, Database Fundamentals.
 
 ---
 
@@ -52,10 +46,20 @@ Problem Solving · Requirements Analysis · Workflow Design · Database Fundamen
 
 ## 🤝 Let's Connect
 
-- **LinkedIn:** [My LinkedIn Profile] https://www.linkedin.com/in/yomna-mohamed-/
-- **Portfolio:** [My Portfolio] https://yomna-mohamed-gjb1vme.gamma.site/
-- **Email:** [yomna25.m@gmail.com] mailto:yomna25.m@gmail.com
+<p align="center">
+  <a href="https://www.linkedin.com/in/yomna-mohamed-/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn"/>
+  </a>
+  <a href="https://yomna-mohamed-gjb1vme.gamma.site/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-purple?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/>
+  </a>
+  <a href="mailto:yomna25.m@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+</p>
 
 ---
 
-*Always learning, building, and improving.* 🚀
+<p align="center">
+  <i>Always learning, building, and improving. 🚀</i>
+</p>
