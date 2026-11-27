@@ -1,15 +1,13 @@
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1200&color=8B5CF6&center=true&vCenter=true&width=600&height=60&lines=Yomna+Mohamed+%F0%9F%91%8B;Software+Engineer;Flutter+Developer" alt="Yomna Mohamed - Software Engineer - Flutter Developer" />
-</p>
-
-<h3 align="center">
-  Computer Science Graduate | Flutter & Dart
-</h3>
+<h1 align="center">
+  Hi there, I'm Yomna Mohamed! 👋
+</h1>
 
 <p align="center">
-  Building practical applications and turning ideas into software solutions.
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=26&pause=1000&color=8B5CF6&center=true&vCenter=true&width=500&height=55&lines=Software+Engineer;Flutter+Developer" alt="Software Engineer | Flutter Developer" />
 </p>
+
+<hr/>
 
 ---
 
